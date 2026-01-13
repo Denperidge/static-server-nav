@@ -10,10 +10,10 @@
     "serve": "eleventy --serve"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.1.2",
     "@picocss/pico": "^2.0.6",
     "adm-zip": "^0.5.16",
-    "glob": "^11.0.0"
+    "glob": "^11.1.0"
   },
   "homepage": "https://github.com/Denperidge/static-server-nav#readme",
   "repository": {
